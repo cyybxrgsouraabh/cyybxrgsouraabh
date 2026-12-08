@@ -1,5 +1,5 @@
-- 👋 Hi, I’m 
-- I specialize in web development 
+- 👋 Hi, I’m Sourabh Singh Bisht
+- Currently exploring NLP Research (RAG & LLM)
 - 📫 How to reach me (sourabh.internships@gmail.com)
 
 <!---
